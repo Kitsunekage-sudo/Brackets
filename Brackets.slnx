@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Brackets/Brackets.vcxproj" Id="ed30d3c9-acdc-4e9f-9b62-83a01907c74b" />
+</Solution>
